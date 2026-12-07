@@ -1,0 +1,15 @@
+cohort_comparison,level,stat_method,n_als_units,n_ctrl_units,n_als_samples,n_ctrl_samples,n_sig_fdr05_total,n_sig_oxidative,n_sig_glia,n_sig_axonal,mean_lfc_ox_core,lfc_SOD1,mean_lfc_glia,lfc_CHIT1,lfc_UNC13A,lfc_STMN2,lfc_NEFL,gse124439_gse153960_donor_overlap_n,gse124439_gse153960_sample_overlap_n,pct_als_ox_gt_Z1,pct_als_ox_gt_ctrlP90,pct_als_glia_gt_Z1,pct_oxLow_gliaHigh,pct_oxHigh_gliaHigh,pct_als_axon_lt_negZ1,rho_ox_glia,rho_sod1_axon_ALS,rho_sod1_axon_CTRL
+GSE124439_AllCortex_Sample,Sample_Level,DESeq2_Welch_t,145,17,145,17,0,0,0,0,0.123,0.260,0.211,0.425,-0.052,0.221,0.047,79,158,,,,,,,,,
+GSE124439_AllCortex_Donor,Donor_Collapsed,DESeq2_Welch_t,76,12,145,17,0,0,0,0,0.066,0.339,0.140,0.240,-0.027,0.403,0.177,79,158,35.5,28.9,30.3,6.6,23.7,10.5,0.714,0.273,0.427
+GSE124439_MotorCortex_Donor,Donor_Collapsed,DESeq2_Welch_t,48,6,80,8,0,0,0,0,0.052,0.209,0.239,0.961,-0.056,0.042,-0.231,79,158,,,,,,,,,
+GSE124439_FrontalCortex_Donor,Donor_Collapsed,DESeq2_Welch_t,63,9,65,9,0,0,0,0,0.112,0.356,0.049,-0.258,0.052,0.546,0.413,79,158,,,,,,,,,
+GSE153960_SpinalCord_Donor_Unadj,Donor_Collapsed,DESeq2_Welch_t,163,56,338,94,21,8,8,5,0.379,0.331,1.121,3.442,-0.688,-0.383,-0.682,79,158,,,,,,,,,
+GSE153960_SpinalCord_Donor_BatchAdj,Donor_Collapsed,DESeq2_BatchAdjusted_OLS_HC3,163,56,338,94,17,8,7,2,0.304,0.236,1.120,3.483,-0.503,-0.109,-0.203,79,158,60.1,56.4,77.3,25.8,51.5,25.2,0.511,0.15,0.385
+GSE153960_SpinalCord_NonOverlap_BatchAdj,Donor_Collapsed,DESeq2_BatchAdjusted_OLS_HC3,109,46,210,74,16,8,6,2,0.312,0.241,1.103,3.329,-0.500,-0.080,-0.152,79,158,60.6,58.7,78.9,26.6,52.3,23.9,0.541,0.004,0.436
+GSE153960_CervicalSC_Donor_BatchAdj,Donor_Collapsed,DESeq2_BatchAdjusted_OLS_HC3,155,41,155,41,18,8,8,2,0.353,0.279,1.250,4.001,-0.657,-0.173,-0.332,79,158,,,,,,,,,
+GSE153960_LumbarSC_Donor_BatchAdj,Donor_Collapsed,DESeq2_BatchAdjusted_OLS_HC3,140,43,140,43,16,8,6,2,0.268,0.225,0.971,2.623,-0.343,-0.006,-0.089,79,158,,,,,,,,,
+GSE153960_MotorCortex_Donor_BatchAdj,Donor_Collapsed,DESeq2_BatchAdjusted_OLS_HC3,140,30,214,46,11,3,6,2,0.041,0.469,0.684,0.970,-0.141,0.663,0.063,79,158,13.6,14.3,49.3,37.1,12.1,7.9,0.607,0.544,0.666
+GSE153960_MotorCortex_NonOverlap_BatchAdj,Donor_Collapsed,DESeq2_BatchAdjusted_OLS_HC3,89,20,123,29,10,3,5,2,0.046,0.652,0.738,1.075,-0.011,1.085,0.279,79,158,11.2,0.0,52.8,42.7,10.1,6.7,0.548,0.565,0.496
+GSE153960_FrontalCortex_Donor_BatchAdj,Donor_Collapsed,DESeq2_BatchAdjusted_OLS_HC3,154,56,154,56,11,5,3,3,0.110,0.451,0.329,-0.066,-0.054,0.602,0.291,79,158,30.5,31.2,24.0,10.4,13.6,6.5,0.569,0.496,0.704
+GSE153960_FrontalCortex_NonOverlap_BatchAdj,Donor_Collapsed,DESeq2_BatchAdjusted_OLS_HC3,99,45,99,45,8,4,2,2,0.184,0.484,0.363,0.002,-0.041,0.586,0.259,79,158,37.4,39.4,24.2,10.1,14.1,5.1,0.543,0.588,0.586
+GSE153960_Cerebellum_Donor_BatchAdj,Donor_Collapsed,DESeq2_BatchAdjusted_OLS_HC3,147,38,158,38,12,5,1,6,0.146,0.420,0.080,-0.517,-0.367,0.462,0.540,79,158,,,,,,,,,
