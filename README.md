@@ -1,5 +1,7 @@
 # ALS-SOD1-ADORE-TOFERSEN: Multi-Modal Translational Audit
 
+Not yet passed internal AI review.
+
 **Author:** Jacob M. Bailey (Independent Researcher) | **ORCID:** [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)  
 **Preprint:** [ALS_SOD1_ADORE_Tofersen_Translational_Audit_Preprint.pdf](https://github.com/jmbailey-bio/ALS-SOD1-ADORE-TOFERSEN/blob/main/ALS_SOD1_ADORE_Tofersen_Translational_Audit_Preprint.pdf) ([Markdown](https://github.com/jmbailey-bio/ALS-SOD1-ADORE-TOFERSEN/blob/main/ALS_SOD1_ADORE_Tofersen_Translational_Audit_Preprint.md))  
 **Preprint DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24918181.svg)](https://doi.org/10.5281/zenodo.24918181) ([10.5281/zenodo.24918181](https://doi.org/10.5281/zenodo.24918181)) | **License:** MIT
